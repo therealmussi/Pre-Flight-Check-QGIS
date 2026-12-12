@@ -1,2 +1,2 @@
 # Pre-Flight-Check-QGIS
-Performs a quick health check of the current QGIS project reporting broken layers, temporary layers, and absolute paths.
+Check invalid layers, temporary memory layers, and relative paths before sharing a QGIS project.
