@@ -2,7 +2,7 @@
 name=Pre-Flight Check
 qgisMinimumVersion=3.22
 description=Controlla layer non validi, layer temporanei in memoria e impostazioni del progetto prima della condivisione.
-version=1.1.0
+version=1.1.1
 author=Matteo Mussillon
 email=ace.mussillonmatteo@gmail.com
 about=Esegue una verifica rapida dello stato di salute del progetto QGIS corrente segnalando layer rotti, layer temporanei e percorsi assoluti.
