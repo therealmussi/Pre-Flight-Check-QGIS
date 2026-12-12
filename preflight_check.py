@@ -28,7 +28,7 @@ class PreFlightDialog(QDialog):
     def __init__(self, iface, parent=None):
         super().__init__(parent)
         self.iface = iface
-        self._secret_buffer = ""
+        self._key_buffer = ""
         self._easter_egg_unlocked = False
         self.setWindowTitle("Pre-Flight Check - Controllo Progetto")
         self.resize(840, 480)
@@ -91,9 +91,9 @@ class PreFlightDialog(QDialog):
         """Intercetta la digitazione segreta 'pluginussi' a finestra aperta."""
         char = event.text().lower()
         if char and char.isalpha():
-            self._secret_buffer = (self._secret_buffer + char)[-15:]
-            if "pluginussi" in self._secret_buffer:
-                self._secret_buffer = ""
+            self._key_buffer = (self._key_buffer + char)[-15:]
+            if "pluginussi" in self._key_buffer:
+                self._key_buffer = ""
                 self._trigger_pluginussi()
         super().keyPressEvent(event)
 
